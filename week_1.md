@@ -230,7 +230,7 @@ else는 if문이 거짓일 때 실행된다
 
 
 
-var
+## var
 
 a = 1 
 b = 2  
@@ -241,7 +241,7 @@ print (a+b)
 
 
 
-if문 1
+## if문 1
 money=6000
 if money < 2000:
     print("버스 타라")
@@ -263,7 +263,7 @@ money가 6000원이므로 5천원보다 많은 조건문이 충족이 된다
 
 
 
-if문 2  (입력에 따른 결과값 출력)
+## if문 2  (입력에 따른 결과값 출력)
 
 aFruitList = ["사과", "바나나"]
 Fruitname = input("어떤 과일을 사고 싶으세요?")
@@ -290,7 +290,7 @@ ex)       사과                                        딸기
 
 
 
-for문 1
+## for문 1
 
 
 
@@ -312,7 +312,7 @@ orange
 
 
 
-for문 2
+## for문 2
 
 result = 0
 for i in range(1, 10):
@@ -334,7 +334,7 @@ result값이 변수 i씩 증가할때 print(result)를 수행한다
 
 
 
-for문과 if문 1
+## for문과 if문 1
 
 
 
@@ -359,7 +359,7 @@ for i in range(1, 10):
 
 
 
-for문과 if문 2
+## for문과 if문 2
 
 
 
@@ -389,7 +389,7 @@ for mark in marks:
 
 
 
-for문과 if문 3 (위와 같은 예제로 range 함수를 이용한 방법)
+## for문과 if문 3 (위와 같은 예제로 range 함수를 이용한 방법)
 
 marks = [90, 25, 67, 45, 80]
 for number in range(len(marks)):
